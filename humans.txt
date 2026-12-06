@@ -1,0 +1,9 @@
+/* TEAM */
+Author: Nguyễn Đức Nhật
+Role: Học sinh lớp 7C — Trường TH&THCS Phúc Đồng
+Location: Xã Hương Bình, Tỉnh Hà Tĩnh, Việt Nam
+Site: https://nguyenducnhat1012014.github.io/
+
+/* TECHNOLOGY */
+Standards: HTML5, CSS3, JavaScript, Schema.org JSON-LD, Web App Manifest
+Hosting: GitHub Pages (HTTPS)

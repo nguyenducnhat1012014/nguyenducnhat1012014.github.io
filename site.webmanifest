@@ -1,0 +1,15 @@
+{
+  "name": "Nguyễn Đức Nhật — Định hướng Công an Công nghệ thông tin",
+  "short_name": "Đức Nhật",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050811",
+  "theme_color": "#050811",
+  "icons": [
+    {
+      "src": "favicon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
