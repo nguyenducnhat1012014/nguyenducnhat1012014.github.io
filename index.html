@@ -639,7 +639,7 @@ if (isDark) document.body.classList.add("dark-mode");
   <button id="back-to-top" type="button" title="Lên đầu trang" aria-label="Lên đầu trang">↑</button>
 
   <script src="app.min.js" defer></script>
-<script>(function(){if(window.innerWidth>768&&!window.matchMedia("(prefers-reduced-motion:reduce)").matches){var loadFx=function(){var s=document.createElement("script");s.src="effects.min.js";s.defer=true;document.body.appendChild(s);};if("requestIdleCallback" in window){requestIdleCallback(loadFx,{timeout:1800});}else{window.addEventListener("load",function(){setTimeout(loadFx,400);},{once:true});}}})();</script>
+<script>(function(){if(window.matchMedia("(min-width:769px)").matches&&!window.matchMedia("(prefers-reduced-motion:reduce)").matches){var loadFx=function(){var s=document.createElement("script");s.src="effects.min.js";s.defer=true;document.body.appendChild(s);};if("requestIdleCallback" in window){requestIdleCallback(loadFx,{timeout:1800});}else{window.addEventListener("load",function(){setTimeout(loadFx,400);},{once:true});}}})();</script>
 
   <nav class="side-dot-nav" id="side-dot-nav" aria-label="Điều hướng nhanh theo mục"></nav>
 
